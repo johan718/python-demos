@@ -1,2 +1,2 @@
-# Python Practice
-Brushing up on my Python.
+# Python Demos
+A collection of small Python examples.
