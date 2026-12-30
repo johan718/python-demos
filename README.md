@@ -1,2 +1,2 @@
-# python-practice
+# Python Practice
 Brushing up on my Python.
