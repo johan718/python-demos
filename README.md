@@ -1,2 +1,2 @@
 # Python Demos
-A collection of small Python examples.
+A collection of Python examples.
