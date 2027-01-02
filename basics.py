@@ -46,3 +46,48 @@ print(f"b = {b}")
 print(f"a and b = {a and b}")  # Logical AND
 print(f"a or b = {a or b}")    # Logical OR
 print(f"not a = {not a}")      # Logical NOT
+
+# Conditional expressions
+print("\nConditional expressions:\n")
+a = 12 
+b = 10
+print(f"a = {a}")
+print(f"b = {b}")
+
+if a < b:
+    pass
+else:
+    print(f"{a} is not less than {b}")
+
+b = 15
+print(f"\na = {a}")
+print(f"b = {b}")
+maxvalue = a if a > b else b
+print(f"maxvalue = {maxvalue}")
+
+suffix = '.html'
+print(f"\nsuffix = {suffix}")
+
+if suffix == '.html':
+    content_type = 'text/html'
+elif suffix == '.jpg':
+    content_type = 'image/jpeg'
+elif suffix == '.png':
+    content_type = 'image/png'
+else:
+    raise RuntimeError(f"Unknown suffix: {suffix!r}")
+
+print(f"content_type = {content_type}")
+
+x = 0
+print(f"\nx = {x}")
+print("Entering the while loop:")
+while (x := x + 1) < 10:
+    if x == 5:
+        print(f"x = {x} (skipping this iteration)")
+        continue
+    elif x == 8:
+        print(f"x = {x} (breaking the loop)")
+        break
+    print(f"x = {x}")
+print("Done")
